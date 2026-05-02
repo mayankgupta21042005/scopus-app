@@ -5,17 +5,4 @@ beautifulsoup4
 plotly
 numpy
 scholarly
-playwright
-selenium
-webdriver-manager
-lxmlstreamlit
-pandas
-requests
-beautifulsoup4
-plotly
-numpy
-scholarly
-playwright
-selenium
-webdriver-manager
 lxml
